@@ -18,10 +18,15 @@ from __future__ import annotations
 
 import argparse
 import math
+import os
 import sys
 from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parents[2]
+
+# Ficha e tabela detalhada moram no cofre, fora do repositório público.
+# O repositório recebe só matrícula e nota, em notas/<semestre>.md.
+COFRE = Path(os.environ.get("COFRE_DOCENCIA", "/opt/data/cofre-docencia"))
 
 PENDENTE = "nao_observado"
 
@@ -354,6 +359,7 @@ def main(argv: list[str] | None = None) -> int:
     )
     parser.add_argument("--capitulo", type=int, required=True)
     parser.add_argument("--semestre", default="2026-2")
+    parser.add_argument("--disciplina", default="calculo-vetorial")
     parser.add_argument("--fichas", type=Path, help="pasta das fichas")
     parser.add_argument("--saida", type=Path, help="arquivo da tabela consolidada")
     parser.add_argument(
@@ -369,13 +375,19 @@ def main(argv: list[str] | None = None) -> int:
     )
     args = parser.parse_args(argv)
 
-    base = RAIZ / "correcoes" / args.semestre / f"capitulo-{args.capitulo}"
-    pasta_fichas = _resolver(args.fichas, base / "fichas")
-    destino = _resolver(args.saida, RAIZ / "notas" / args.semestre / f"capitulo-{args.capitulo}.md")
+    base_cofre = COFRE / args.semestre / args.disciplina
+    pasta_fichas = _resolver(args.fichas, base_cofre / "fichas")
+    destino = _resolver(args.saida, base_cofre / "notas" / f"capitulo-{args.capitulo}.md")
 
+    # Pasta inexistente é erro, não ausência de trabalho. O silêncio aqui já
+    # fez parecer que não havia ficha pendente quando o caminho estava errado.
     if not pasta_fichas.is_dir():
-        print(f"sem fichas em {pasta_fichas}", file=sys.stderr)
-        return 0
+        print(
+            f"erro: pasta de fichas não existe: {pasta_fichas}\n"
+            f"      confira --semestre e --disciplina, ou passe --fichas",
+            file=sys.stderr,
+        )
+        return 2
 
     arquivos = sorted(p for p in pasta_fichas.glob("*.md") if not p.name.startswith("_"))
     if not arquivos:

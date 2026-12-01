@@ -119,21 +119,24 @@ Notas em branco contam como 0.
 
 ## Comandos
 
-O `--fichas` é **obrigatório** na prática: sem ele o script procura
-`correcoes/<semestre>/capitulo-<N>/fichas`, que não existe mais, e devolve
-"nenhuma ficha" em silêncio.
+Os caminhos padrão do script já apontam para o cofre:
+`/opt/data/cofre-docencia/<semestre>/<disciplina>/fichas`, com `--disciplina`
+valendo `calculo-vetorial` por omissão. A tabela detalhada é gravada em
+`<cofre>/<semestre>/<disciplina>/notas/capitulo-<N>.md`, **nunca** no
+repositório. Se a pasta de fichas não existir, o script para com erro e mostra
+o caminho, em vez de responder "nenhuma ficha".
 
 ```bash
-COFRE=/opt/data/cofre-docencia/2026-2/calculo-vetorial
+# validação; já lê as fichas do cofre e não escreve nada
+python3 correcoes/ferramentas/nota-capitulo.py --capitulo 0 --pendentes
 
-# validação e cálculo, lendo as fichas do cofre
-python3 correcoes/ferramentas/nota-capitulo.py --capitulo 0 \
-    --fichas "$COFRE/fichas" --saida /tmp/cap0.md --pendentes
+# cálculo e gravação da tabela detalhada, no cofre
+python3 correcoes/ferramentas/nota-capitulo.py --capitulo 0 --escrever
 
 # PDF de devolução
 python3 correcoes/ferramentas/parecer-pdf.py --matricula 202510086711 --capitulo 0 \
-    --comentario "$COFRE/pareceres/202510086711.md" \
-    --saida "$COFRE/pareceres/202510086711-cap0.pdf"
+    --comentario /opt/data/cofre-docencia/2026-2/calculo-vetorial/pareceres/202510086711.md \
+    --saida /opt/data/cofre-docencia/2026-2/calculo-vetorial/pareceres/202510086711-cap0.pdf
 ```
 
 A rubrica completa, com níveis, teste do exemplo bobo, âncoras de fala e a
