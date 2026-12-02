@@ -86,7 +86,7 @@
 | Avaliação              | Data   | Conteúdo                        |
 | ---------------------- | ------ | ------------------------------- |
 | Avaliação 1            | 30/nov | Cap 0                           |
-| Avaliação 2            | 09/dez | Cap 1                           |
+| Avaliação 2            | 09/dez | Cap 1 · [especificação](https://oangelo.github.io/Calculo-Vetorial-Exploracao-Espacial/especificacoes/capitulo-1-funcoes-vetoriais/especificacao.html) |
 | Avaliação 3            | 21/dez | Cap 2                           |
 | Avaliação 4            | 27/jan | Cap 3                           |
 | Avaliação 5            | 15/fev | Cap 4                           |
