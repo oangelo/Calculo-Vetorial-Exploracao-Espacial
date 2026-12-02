@@ -51,7 +51,7 @@
 | 4   | **Seg 30/nov**  | 0    | avaliação  | 📝 **Avaliação — Cap 0** · [especificação](https://oangelo.github.io/Calculo-Vetorial-Exploracao-Espacial/especificacoes/capitulo-0-revisao/especificacao.html) |
 | 5   | Qua 02/dez      | 1    | 1/2        | Funções de Várias Variáveis Reais a Valores Vetoriais                                              |
 | 6   | Seg 07/dez      | 1    | 2/2        | Funções de Várias Variáveis Reais a Valores Vetoriais                                              |
-| 7   | **Qua 09/dez**  | 1    | avaliação  | 📝 **Avaliação — Cap 1**                                                                            |
+| 7   | **Qua 09/dez**  | 1    | avaliação  | 📝 **Avaliação — Cap 1** · [especificação](https://oangelo.github.io/Calculo-Vetorial-Exploracao-Espacial/especificacoes/capitulo-1-funcoes-vetoriais/especificacao.html) |
 | 8   | Seg 14/dez      | 2    | 1/2        | Integrais Duplas                                                                                   |
 | 9   | Qua 16/dez      | 2    | 2/2        | Integrais Duplas                                                                                   |
 | 10  | **Seg 21/dez**  | 2    | avaliação  | 📝 **Avaliação — Cap 2** (última aula antes do recesso)                                             |
