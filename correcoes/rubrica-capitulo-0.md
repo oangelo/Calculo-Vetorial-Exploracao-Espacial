@@ -159,6 +159,21 @@ forem gravados.
 | "não tem numeração nem índice"                           | `organizacao: nao`       |
 | "não dá para ler" / "tive que decifrar"                  | `clareza: nao`           |
 | "é um formulário, não explica nada"                      | `autonomia: 1`           |
+| aponta um erro do resumo, sem dizer que item falta       | `pontos de retorno`, **não** mexe no nível |
+
+A última linha é decisão do professor e vale mais que as demais: erro apontado no
+áudio (definição torta, procedimento que ele corrige, exemplo errado) vai para
+"pontos de retorno ao aluno" e **não** desconta nota. O nível do título só cai
+quando o professor diz que o item faltou ou que o procedimento não fecha.
+
+Falas que **revogam** um nível já dado — entram como correção, e não como nova
+falha somada:
+
+| Fala                                                     | Efeito                   |
+| :------------------------------------------------------- | :----------------------- |
+| "não tem nenhum exemplo em nenhum lugar"                 | `exemplos_globais: 1`    |
+| "os exemplos são básicos" / "substituição direta"        | `exemplos_globais: 2`    |
+| "aceitável" / "bem básico" / "sem mais"                  | `titulo_N: 2`            |
 
 ## 8. Anti-deriva
 
