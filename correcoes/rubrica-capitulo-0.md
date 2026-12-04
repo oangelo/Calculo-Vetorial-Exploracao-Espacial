@@ -184,6 +184,12 @@ numa descrição de percurso — símbolos, "por que funciona" e se o procedimen
 fecha. Presença se anota no corpo da ficha; o campo continua `nao_observado`
 até uma fala que julgue o bloco.
 
+**Áudio comprimido não é folha errada.** Quando a fala soa imprecisa ("produto
+misto é produto vetorial vezes escalar"), a causa provável é a compressão da
+fala, não um erro no resumo. Levante a dúvida no corpo da ficha, como
+"hipótese a confirmar", e **só** ponha em pontos de retorno depois que o
+professor confirmar. Ponto de retorno inventado custa credibilidade no parecer.
+
 ## 8. Anti-deriva
 
 Corrigindo aluno por aluno, o mesmo defeito é descrito com palavras diferentes
