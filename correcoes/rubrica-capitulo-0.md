@@ -155,6 +155,7 @@ forem gravados.
 | "errou a ordem dos passos"                               | `titulo_N: 2`            |
 | "faltou o quando usar"                                   | `titulo_N: 1`            |
 | "o procedimento não fecha" / "não chega no resultado"    | `titulo_N: 1`            |
+| "ficou em branco" / "não deu nada mais" (seção do escopo ausente) | `titulo_N: 1`    |
 | "os exemplos são todos substituição direta"              | `exemplos_globais: 1`    |
 | "não tem numeração nem índice"                           | `organizacao: nao`       |
 | "não dá para ler" / "tive que decifrar"                  | `clareza: nao`           |
