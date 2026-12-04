@@ -30,6 +30,7 @@ from reportlab.pdfbase import pdfmetrics
 from reportlab.pdfbase.ttfonts import TTFont
 from reportlab.platypus import (
     BaseDocTemplate,
+    CondPageBreak,
     Frame,
     KeepTogether,
     PageBreak,
@@ -139,7 +140,16 @@ def estilos() -> dict[str, ParagraphStyle]:
             "secao", fontName="DejaVu-Bold", fontSize=10.2, leading=13.5, spaceBefore=7, spaceAfter=4
         ),
         "corpo": ParagraphStyle(
-            "corpo", fontName="DejaVu", fontSize=9.2, leading=13.2, alignment=TA_JUSTIFY, spaceAfter=4.5
+            "corpo",
+            fontName="DejaVu",
+            fontSize=9.2,
+            leading=13.2,
+            alignment=TA_JUSTIFY,
+            spaceAfter=4.5,
+            # Sem isto, um parágrafo que cai no fim da página não aceita ser
+            # partido e o reportlab aborta com LayoutError "too large".
+            allowOrphans=1,
+            allowWidows=1,
         ),
         "cel": ParagraphStyle("cel", fontName="DejaVu", fontSize=8.6, leading=11, alignment=TA_LEFT),
         "celB": ParagraphStyle("celB", fontName="DejaVu-Bold", fontSize=8.6, leading=11),
@@ -237,6 +247,10 @@ def construir(
 
     fluxo.append(Paragraph("Comentário", st["secao"]))
     for par in comentario:
+        # Sem isto, um parágrafo que cai numa sobra de poucos pontos no pé da
+        # página não tem espaço para uma linha, o split falha e o reportlab
+        # aborta com LayoutError "too large on page N".
+        fluxo.append(CondPageBreak(3 * st["corpo"].leading))
         fluxo.append(Paragraph(_escapar(par), st["corpo"]))
 
     # Manifestação em página própria: é o que a aluna preenche e assina.
