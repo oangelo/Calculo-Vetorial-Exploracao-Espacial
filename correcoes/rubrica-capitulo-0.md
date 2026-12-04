@@ -84,8 +84,12 @@ existem; se faltam exemplos em vários títulos, o global não passa de 1.
 
 | Campo         | `sim` quando                                                       |
 | :------------ | :----------------------------------------------------------------- |
-| `organizacao` | Os seis blocos existem, na ordem do escopo, e dá para localizá-los  |
+| `organizacao` | Os blocos que existem estão na ordem do escopo e dá para localizá-los |
 | `clareza`     | Um terceiro entende na primeira leitura **e** a letra é legível     |
+
+**Completude não entra em `organizacao`.** Um título ausente já custa o ponto
+inteiro daquele título; cobrar de novo em forma seria contar o mesmo defeito
+duas vezes. `organizacao` julga a ordem e a localização do que foi escrito.
 
 Forma vale 2 dos 10 pontos. É mais peso do que a especificação sugere ("a forma
 desempata") — divergência assumida. Ajustar o texto da especificação no próximo
@@ -156,6 +160,8 @@ forem gravados.
 | "faltou o quando usar"                                   | `titulo_N: 1`            |
 | "o procedimento não fecha" / "não chega no resultado"    | `titulo_N: 1`            |
 | "ficou em branco" / "não deu nada mais" (seção do escopo ausente) | `titulo_N: 1`    |
+| "não tem seção dedicada" / "só cita as equações gerais"   | `titulo_N: 1`            |
+| "faltou" + nome do título                                 | `titulo_N: 1`            |
 | "os exemplos são todos substituição direta"              | `exemplos_globais: 1`    |
 | "não tem numeração nem índice"                           | `organizacao: nao`       |
 | "não dá para ler" / "tive que decifrar"                  | `clareza: nao`           |
