@@ -174,6 +174,15 @@ falha somada:
 | "não tem nenhum exemplo em nenhum lugar"                 | `exemplos_globais: 1`    |
 | "os exemplos são básicos" / "substituição direta"        | `exemplos_globais: 2`    |
 | "aceitável" / "bem básico" / "sem mais"                  | `titulo_N: 2`            |
+| descreve só o que está na folha ("falou de", "tem um diagrama", "deu um exemplo") | campo segue `nao_observado` |
+| "está tudo lá, cobriu com detalhe"                        | `titulo_N: 3`            |
+
+**Descrição de presença não é nível.** "Ela botou o ponto, definiu a norma, deu
+um exemplo, falou de comutatividade" diz que o item existe, não que está
+correto. Nível 3 exige os seis itens confirmados, e três deles não se enxergam
+numa descrição de percurso — símbolos, "por que funciona" e se o procedimento
+fecha. Presença se anota no corpo da ficha; o campo continua `nao_observado`
+até uma fala que julgue o bloco.
 
 ## 8. Anti-deriva
 
