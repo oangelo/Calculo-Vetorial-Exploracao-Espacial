@@ -18,6 +18,7 @@ import argparse
 import csv
 import io
 import os
+import re
 import sys
 from pathlib import Path
 
@@ -46,6 +47,7 @@ COFRE = Path(os.environ.get("COFRE_DOCENCIA", "/opt/data/cofre-docencia"))
 
 REGULAR = "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"
 BOLD = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
+MONO = "/usr/share/fonts/truetype/dejavu/DejaVuSansMono.ttf"
 
 CINZA = colors.HexColor("#555555")
 LINHA = colors.HexColor("#BBBBBB")
@@ -77,6 +79,7 @@ LEGENDA = (
 def _fonte() -> None:
     pdfmetrics.registerFont(TTFont("DejaVu", REGULAR))
     pdfmetrics.registerFont(TTFont("DejaVu-Bold", BOLD))
+    pdfmetrics.registerFont(TTFont("DejaVuMono", MONO))
     pdfmetrics.registerFontFamily(
         "DejaVu", normal="DejaVu", bold="DejaVu-Bold", italic="DejaVu", boldItalic="DejaVu-Bold"
     )
@@ -130,6 +133,22 @@ def brl(x: float) -> str:
 def _escapar(texto: str) -> str:
     """reportlab interpreta markup; texto livre precisa dos sinais escapados."""
     return texto.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
+
+
+NEGRITO = re.compile(r"\*\*(.+?)\*\*")
+CODIGO = re.compile(r"`([^`]+)`")
+
+
+def _md(texto: str) -> str:
+    """Converte o markdown inline do comentário no markup do reportlab.
+
+    O comentário é escrito em Markdown — é o mesmo arquivo que o professor lê.
+    Sem esta conversão o PDF entregue à aluna sai com `**` e crases à mostra.
+    """
+    texto = _escapar(texto)
+    texto = CODIGO.sub(r'<font name="DejaVuMono">\1</font>', texto)
+    texto = NEGRITO.sub(r"<b>\1</b>", texto)
+    return texto
 
 
 def estilos() -> dict[str, ParagraphStyle]:
@@ -251,7 +270,7 @@ def construir(
         # página não tem espaço para uma linha, o split falha e o reportlab
         # aborta com LayoutError "too large on page N".
         fluxo.append(CondPageBreak(3 * st["corpo"].leading))
-        fluxo.append(Paragraph(_escapar(par), st["corpo"]))
+        fluxo.append(Paragraph(_md(par), st["corpo"]))
 
     # Manifestação em página própria: é o que a aluna preenche e assina.
     fluxo.append(PageBreak())
