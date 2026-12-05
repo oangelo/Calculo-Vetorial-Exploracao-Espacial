@@ -1,0 +1,387 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>
+      Especificação 1 — Funções de várias variáveis reais a valores vetoriais
+    </title>
+    <link rel="stylesheet" href="../especificacoes.css" />
+    <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+  </head>
+  <body>
+    <main class="spec">
+      <header class="spec-header">
+        <p class="spec-kicker">ESPECIFICAÇÃO · CAP 1</p>
+        <h1 class="spec-title">
+          Especificação 1 — Funções de várias variáveis reais a valores
+          vetoriais
+        </h1>
+        <p class="spec-subtitle">Cálculo Vetorial — IPRJ/UERJ · 2026/2</p>
+      </header>
+
+      <section class="spec-section">
+        <h2>O que este documento é</h2>
+        <p>
+          Esta especificação define o escopo, o critério de aceite e o protocolo
+          do resumo de memória do capítulo 1. Ela não ensina a matemática: diz o
+          que o resumo precisa conter. Quem lê o resumo precisa conseguir
+          entender os tópicos de maneira clara e ver que ele atende a critérios
+          mínimos de legibilidade, organização e rigor matemático.
+        </p>
+        <p class="spec-note">
+          O resumo é escrito de memória, em sala, no horário da aula. É ele que
+          vale nota.
+        </p>
+      </section>
+
+      <section class="spec-section">
+        <h2>1. Escopo — os cinco títulos</h2>
+        <p>Um bloco para cada um, nesta ordem:</p>
+        <ol class="spec-list">
+          <li>
+            <p>
+              <strong>Função vetorial</strong> — \(\vec r(t)=(x(t),y(t),z(t))\);
+              curva e trajetória; derivada componente a componente; velocidade
+              \(\vec r'(t)\), rapidez \(\|\vec r'(t)\|\) e aceleração \(\vec
+              r''(t)\); norma constante implica \(\vec r(t)\cdot\vec r'(t)=0\).
+              Símbolos: \(\vec r\), \(t\), \(\vec r'\), \(\vec r''\), \(\|\vec
+              r'\|\).
+            </p>
+          </li>
+          <li>
+            <p>
+              <strong>Campo vetorial</strong> — \(\vec F(x,y)=(P,Q)\) e \(\vec
+              F(x,y,z)=(P,Q,R)\); domínio e contradomínio na mesma dimensão;
+              visualização por setas; campos linear, circular e radial;
+              singularidades; campo gravitacional \(\vec g=-GM\,\vec r/r^3\).
+              Símbolos: \(\vec F\), \(P\), \(Q\), \(R\), \(x\), \(y\), \(z\),
+              \(\vec r\), \(r=\|\vec r\|\) e \(\hat r\).
+            </p>
+          </li>
+          <li>
+            <p>
+              <strong>Limite</strong> — limite componente a componente; limite
+              de função de duas variáveis. Símbolos: \(\lim\), \((x_0,y_0)\),
+              \(L\), \(\varepsilon\) e \(\delta\).
+            </p>
+          </li>
+          <li>
+            <p>
+              <strong>Rotacional</strong> — \(\nabla\times\vec F\); determinante
+              formal; direção, sentido e magnitude do vetor resultante; campo
+              irrotacional; leitura pela pá de moinho. Símbolos:
+              \(\nabla\times\vec F\), \(\hat i\), \(\hat j\), \(\hat k\), \(P\),
+              \(Q\) e \(R\).
+            </p>
+          </li>
+          <li>
+            <p>
+              <strong>Divergente</strong> — \(\nabla\cdot\vec F\); fonte,
+              sumidouro e campo solenoidal; linearidade; identidade
+              \(\nabla\cdot(\nabla\times\vec A)=0\). Símbolos: \(\nabla\cdot\vec
+              F\), \(\nabla\), \(P\), \(Q\) e \(R\).
+            </p>
+          </li>
+        </ol>
+      </section>
+
+      <section class="spec-section">
+        <h2>2. Critério de aceite — o que cada título precisa ter</h2>
+        <p>
+          Cada um dos cinco títulos só é aceito se cumprir os seis itens abaixo:
+        </p>
+        <ul class="spec-list">
+          <li>
+            <strong>A definição em palavras</strong> — o que o objeto é, sem
+            fórmula.
+          </li>
+          <li>
+            <strong>Quando usar</strong> — a forma do problema que denuncia o
+            objeto: a assinatura que o distingue dos demais. É este item que
+            decide a escolha.
+          </li>
+          <li>
+            <strong>O procedimento</strong> — os passos, na ordem em que se
+            executam, do começo ao resultado.
+          </li>
+          <li>
+            <strong>O que é cada símbolo</strong> — os símbolos listados no
+            escopo do título: o que cada um representa no cálculo, e o que ele
+            percorre quando é variável.
+          </li>
+          <li>
+            <strong>Um exemplo resolvido</strong> — nos títulos de campo
+            vetorial, rotacional e divergente, é o exemplo de referência da
+            seção 3. Nos demais, é o exemplo que você usou para estudar, com o
+            passo a passo escrito por você.
+          </li>
+          <li><strong>Por que funciona</strong> — em palavras.</li>
+        </ul>
+        <p class="spec-note">
+          Os seis itens são critérios de qualidade, não uma estrutura
+          obrigatória: o resumo não precisa nomeá-los nem apresentá-los como
+          itens separados. O que se cobra é que o conteúdo esteja lá.
+        </p>
+        <p>
+          <strong>A demonstração é sugerida, não exigida.</strong> Se sobrar
+          tempo, faça <strong>uma</strong>, à sua escolha:
+        </p>
+        <ul class="spec-list">
+          <li>
+            <strong>(a)</strong> por que a derivada de uma função vetorial é
+            calculada componente a componente;
+          </li>
+          <li>
+            <strong>(b)</strong> por que o limite de duas variáveis precisa ser
+            independente do caminho;
+          </li>
+          <li>
+            <strong>(c)</strong> por que o rotacional mede a rotação local — o
+            que a pá de moinho mostra;
+          </li>
+          <li>
+            <strong>(d)</strong> por que o divergente mede a expansão local — o
+            que o fluxo através de uma caixa pequena mostra.
+          </li>
+        </ul>
+        <p>
+          <strong>Como o critério vira nota.</strong> Dois números, cada um de 1
+          a 3:
+        </p>
+        <table class="spec-table">
+          <thead>
+            <tr>
+              <th>Nível</th>
+              <th>Conteúdo</th>
+              <th>Forma</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>3</strong></td>
+              <td>
+                Os cinco títulos estão completos e corretos; os três exemplos de
+                referência estão resolvidos, com os esboços dos campos planos e
+                as derivadas do campo gravitacional
+              </td>
+              <td>
+                Acha os cinco títulos, entende na primeira leitura, letra
+                legível, esboços com eixos e escala
+              </td>
+            </tr>
+            <tr>
+              <td><strong>2</strong></td>
+              <td>Passam com uma ou duas falhas de procedimento</td>
+              <td>Um dos critérios de forma falha</td>
+            </tr>
+            <tr>
+              <td><strong>1</strong></td>
+              <td>
+                Não passam — falta o "quando usar", ou o procedimento não fecha
+              </td>
+              <td>Dois ou três falham</td>
+            </tr>
+          </tbody>
+        </table>
+        <p>
+          <strong>O conteúdo é o que conta; a forma desempata.</strong> Resumo
+          bonito que não resolve o problema não passa por conteúdo.
+        </p>
+      </section>
+
+      <section class="spec-section">
+        <h2>3. Exemplos de referência — campo, rotacional e divergente</h2>
+        <p>
+          Nos títulos de <strong>campo vetorial</strong>,
+          <strong>rotacional</strong> e <strong>divergente</strong>, o exemplo
+          resolvido é fixo. Ele é o mesmo campo do começo ao fim: você constrói
+          o campo gravitacional no título de campo vetorial, calcula o
+          rotacional mais adiante e o divergente no último. Nos outros dois
+          títulos, o exemplo é o que você usou para estudar.
+        </p>
+
+        <h3>
+          3.1 Campo vetorial — os dois campos planos e a construção do campo
+          gravitacional
+        </h3>
+        <p>
+          Considere os campos planos \(\vec F(x,y)=(x,y)\) e \(\vec
+          G(x,y)=(-y,x)\), e uma massa \(M\) na origem.
+        </p>
+        <p><strong>Para \(\vec F\) e \(\vec G\), o resumo deve:</strong></p>
+        <ul class="spec-list">
+          <li>
+            <strong>esboçar os dois campos</strong> em uma mesma grade, com
+            eixos, escala e pelo menos oito pontos em cada. Em cada ponto, a
+            seta começa no ponto e tem comprimento proporcional à norma do campo
+            naquele ponto;
+          </li>
+          <li>
+            <strong>mostrar que</strong> \(|\vec F|=|\vec G|=r\), onde
+            \(r=\sqrt{x^2+y^2}\);
+          </li>
+          <li>
+            <strong>mostrar que</strong> \(\vec G(x,y)\cdot(x,y)=0\) e dizer o
+            que isso significa geometricamente;
+          </li>
+          <li>
+            <strong>identificar o padrão</strong> de cada campo: para onde as
+            setas apontam e como o comprimento varia quando \(r\) cresce.
+          </li>
+        </ul>
+        <p>
+          <strong
+            >Ainda no título de campo vetorial, construa \(\vec g\) a partir de
+            duas informações físicas:</strong
+          >
+        </p>
+        <ul class="spec-list">
+          <li>
+            a força gravitacional é <strong>central e atrativa</strong>: a
+            direção é a da reta que passa pela massa e pelo ponto, no sentido da
+            massa;
+          </li>
+          <li>
+            a intensidade cai com o <strong>inverso do quadrado</strong> da
+            distância: \(|\vec g|=GM/r^2\), com \(G>0\) e \(M>0\).
+          </li>
+        </ul>
+        <p>O resumo deve explicitar:</p>
+        <ul class="spec-list">
+          <li>o vetor unitário \(\hat r=\vec r/r\);</li>
+          <li>a direção \(-\hat r\);</li>
+          <li>a magnitude \(GM/r^2\);</li>
+          <li>
+            a expressão final \[ \vec g=-GM\,\frac{\hat r}{r^2}=-GM\,\frac{\vec
+            r}{r^3}; \]
+          </li>
+          <li>o domínio \(\vec r\neq\vec 0\).</li>
+        </ul>
+        <p class="spec-note">
+          O esboço de \(\vec F\) e \(\vec G\) é feito à mão. Não é necessário
+          esboçar \(\vec g\): ele está no \(\mathbb R^3\) e o exemplo é
+          algébrico.
+        </p>
+
+        <h3>3.2 Rotacional — o campo gravitacional</h3>
+        <p>Use o campo \(\vec g\) construído em 3.1. No resumo:</p>
+        <ul class="spec-list">
+          <li>escreva \(\nabla\times\vec g\) componente a componente;</li>
+          <li>
+            calcule \(\partial g_x/\partial y\) e \(\partial g_y/\partial x\) em
+            detalhe, com \(g_x=-GMx/r^3\), \(g_y=-GMy/r^3\) e
+            \(r=(x^2+y^2+z^2)^{1/2}\);
+          </li>
+          <li>
+            mostre que os dois resultados são iguais e conclua que a componente
+            \(z\) do rotacional é nula;
+          </li>
+          <li>por simetria, conclua \(\nabla\times\vec g=\vec 0\);</li>
+          <li>
+            interprete: o campo é irrotacional; uma pá de moinho colocada no
+            campo não gira. Diga por que a simetria radial garante isso.
+          </li>
+        </ul>
+        <p class="spec-note">
+          Não basta citar o resultado: o cálculo de uma componente precisa
+          aparecer. As outras duas são obtidas por simetria, com a simetria
+          explicitada.
+        </p>
+
+        <h3>3.3 Divergente — o campo gravitacional</h3>
+        <p>Use o mesmo \(\vec g\). No resumo:</p>
+        <ul class="spec-list">
+          <li>escreva \(\nabla\cdot\vec g\) componente a componente;</li>
+          <li>calcule \(\partial g_x/\partial x\) em detalhe;</li>
+          <li>
+            obtenha \(\partial g_y/\partial y\) e \(\partial g_z/\partial z\)
+            por simetria e some;
+          </li>
+          <li>conclua \(\nabla\cdot\vec g=0\) para \(\vec r\neq\vec 0\);</li>
+          <li>
+            interprete: fora da massa o campo é solenoidal; a fonte está na
+            massa, onde o campo não está definido; a divergência não captura a
+            origem.
+          </li>
+        </ul>
+        <p class="spec-note">
+          O cálculo vale para \(\vec r\neq\vec 0\). O resumo deve dizer por quê
+          e o que acontece na origem. A função delta de Dirac não entra no
+          escopo.
+        </p>
+      </section>
+
+      <section class="spec-section">
+        <h2>4. A semana antes, até o dia marcado</h2>
+        <p>
+          Você tem o material e sabe a data. Estude pelo que preferir — livro,
+          notas, vídeo ou IA. O que se espera nesse intervalo:
+        </p>
+        <ul class="spec-list">
+          <li>
+            <strong>Rascunhe várias vezes.</strong> A primeira versão serve para
+            descobrir o que você não sabe; a terceira é a que fica na cabeça.
+          </li>
+          <li>
+            <strong>Treine os dois esboços à mão</strong>, com escala. O esboço
+            precisa comunicar direção, sentido e intensidade, não ser um desenho
+            bonito.
+          </li>
+          <li>
+            <strong
+              >Refaça a construção de \(\vec g\) e as derivadas do rotacional e
+              do divergente sem olhar.</strong
+            >
+            É o trecho com mais álgebra; decorar o resultado não resolve.
+          </li>
+          <li>
+            <strong
+              >Peça a um colega para ler — se quiser, e em qualquer
+              lugar.</strong
+            >
+            Às vezes é fácil entender o próprio texto, mas não para um terceiro.
+          </li>
+          <li>
+            <strong
+              >Antes do dia da avaliação, escreva de cabeça um resumo que atenda
+              aos critérios de aceite e caiba em duas folhas A4 (frente e
+              verso).</strong
+            >
+            Não é para entregar antes: é o teste que mostra se você já consegue.
+          </li>
+        </ul>
+      </section>
+
+      <section class="spec-section">
+        <h2>5. O dia do resumo</h2>
+        <ul class="spec-list">
+          <li>
+            <strong>No horário da aula, em sala e sem consulta.</strong> Você
+            recebe <strong>duas folhas A4 (frente e verso), nada mais</strong>;
+            o resumo inteiro precisa caber nelas. Pode escrever a caneta e a
+            lápis. Nada em cima da mesa além das duas folhas, caneta e lápis.
+          </li>
+          <li>
+            Cinco blocos, um por título, na ordem do escopo. Os critérios
+            precisam estar atendidos, mas não precisam aparecer como itens
+            explícitos — o limite de duas folhas
+            <strong>não reduz o escopo</strong>; obriga a escrever com concisão.
+          </li>
+          <li>
+            Os três exemplos de referência são obrigatórios. Nos outros dois
+            títulos, vale o exemplo que você estudou.
+          </li>
+          <li>
+            <strong>Entrega:</strong> o resumo, nas duas folhas recebidas.
+          </li>
+        </ul>
+      </section>
+
+      <footer class="spec-footer">
+        Especificação 1 · Cálculo Vetorial · IPRJ/UERJ · 2026/2 ·
+        <a href="../../planejamento/planejamento-CV-2026-2.md">cronograma</a>
+      </footer>
+    </main>
+  </body>
+</html>
