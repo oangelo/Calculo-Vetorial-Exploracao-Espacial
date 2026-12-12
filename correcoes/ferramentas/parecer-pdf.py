@@ -266,10 +266,6 @@ def construir(
 
     fluxo.append(Paragraph("Comentário", st["secao"]))
     for par in comentario:
-        # Sem isto, um parágrafo que cai numa sobra de poucos pontos no pé da
-        # página não tem espaço para uma linha, o split falha e o reportlab
-        # aborta com LayoutError "too large on page N".
-        fluxo.append(CondPageBreak(3 * st["corpo"].leading))
         fluxo.append(Paragraph(_md(par), st["corpo"]))
 
     # Manifestação em página própria: é o que a aluna preenche e assina.
@@ -335,6 +331,37 @@ def construir(
     return fluxo
 
 
+def _paginar(fluxo: list, largura: float, altura: float) -> list:
+    """Insere PageBreak onde o fluxo não couber na página.
+
+    O paginador do reportlab 5.1 aborta com LayoutError "too large on page N"
+    quando um fluxo passa da primeira página deste documento (frame único, com
+    desenho no rodapé): depois do FrameBreak gerado ele repete a tentativa no
+    mesmo frame. Medir aqui e quebrar explicitamente evita esse caminho, e
+    nenhum parágrafo fica partido entre páginas.
+    """
+    saida: list = []
+    usado = 0.0
+    for item in fluxo:
+        if isinstance(item, (PageBreak, CondPageBreak)):
+            saida.append(PageBreak())
+            usado = 0.0
+            continue
+        antes = item.getSpaceBefore() if hasattr(item, "getSpaceBefore") else 0
+        depois = item.getSpaceAfter() if hasattr(item, "getSpaceAfter") else 0
+        try:
+            _, altura_item = item.wrap(largura, altura)
+        except Exception:
+            altura_item = 0
+        if saida and usado + antes + altura_item + depois > altura:
+            saida.append(PageBreak())
+            usado = 0.0
+            antes = 0
+        saida.append(item)
+        usado += antes + altura_item + depois
+    return saida
+
+
 def _novo_doc(saida, titulo: str, total_paginas: int | None, rodape: str) -> BaseDocTemplate:
     doc = BaseDocTemplate(
         saida,
@@ -394,6 +421,9 @@ def main(argv: list[str] | None = None) -> int:
     rodape = f"Cálculo Vetorial, capítulo {args.capitulo} · matrícula {args.matricula}"
 
     fluxo = construir(fichas, ler_nome(args.matricula), partes, titulo_curso, subtitulo, args.componente)
+    largura = A4[0] - 34 * mm
+    altura = A4[1] - 33 * mm
+    fluxo = _paginar(fluxo, largura, altura)
 
     # primeira passagem só para descobrir o total de páginas
     doc = _novo_doc(io.BytesIO(), titulo_curso, None, rodape)

@@ -56,6 +56,10 @@ PERGUNTAS = {
 
 NIVEL_PONTOS = {1: 0.0, 2: 0.5, 3: 1.0}
 
+# Organização e clareza são binárias na rubrica, mas o professor às vezes dá meio
+# ponto ("precisa ser trabalhada, mas não é o caso de zerar"). "0.5" registra isso.
+PONTOS_SIM_NAO = {"sim": 1.0, "0.5": 0.5, "nao": 0.0}
+
 DERIVADOS = ("cobertura", "conteudo", "forma", "nota", "status")
 
 
@@ -103,6 +107,7 @@ def _normalizar(campo: str, valor: str) -> str:
         valor = valor.strip().lower()
         if valor == "não":
             valor = "nao"
+        valor = valor.replace(",", ".")
     return valor
 
 
@@ -124,8 +129,8 @@ def validar(dados: dict[str, str]) -> list[str]:
         if valor == PENDENTE:
             continue
         if campo in CAMPOS_SIM_NAO:
-            if valor not in {"sim", "nao"}:
-                erros.append(f"'{campo}' deve ser sim/nao, veio {valor!r}")
+            if valor not in PONTOS_SIM_NAO:
+                erros.append(f"'{campo}' deve ser sim/nao/0.5, veio {valor!r}")
         elif valor not in {"1", "2", "3"}:
             erros.append(f"'{campo}' deve ser 1, 2, 3 ou {PENDENTE}, veio {valor!r}")
 
@@ -153,8 +158,8 @@ def calcular(dados: dict[str, str]) -> dict[str, str | float]:
     nota = (
         sum(NIVEL_PONTOS[n] for n in niveis)
         + NIVEL_PONTOS[int(dados["exemplos_globais"])]
-        + (1.0 if dados["organizacao"] == "sim" else 0.0)
-        + (1.0 if dados["clareza"] == "sim" else 0.0)
+        + PONTOS_SIM_NAO[dados["organizacao"]]
+        + PONTOS_SIM_NAO[dados["clareza"]]
         + NIVEL_PONTOS[int(dados["autonomia"])]
     )
 
