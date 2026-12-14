@@ -1,0 +1,123 @@
+<section>
+  <section>
+    <div class="slide-header">SEÇÃO 05 · DEFINIÇÃO</div>
+    <div class="slide-body">
+      <h2>Definição de Integral Dupla</h2>
+      <div class="math-section">
+        <p>
+          \(f\) é <strong>integrável</strong> sobre \(D\) quando as somas de
+          Riemann convergem para um único número, independente da malha e da
+          escolha dos pontos.
+        </p>
+      </div>
+      <div class="formula-spotlight">
+        <p>
+          \[ \iint_D f(x,y)\,dA = \lim_{\max \Delta A_{ij} \to 0}
+          \sum_{i=1}^{m}\sum_{j=1}^{n} f(x_{ij}, y_{ij})\,\Delta A_{ij} \]
+        </p>
+      </div>
+      <div class="math-section">
+        <p>
+          <strong>Os símbolos.</strong> \(D\) é a região de integração,
+          limitada. \(\Delta A_{ij}\) é a área de cada sub-retângulo.
+          \((x_{ij}, y_{ij})\) é um ponto qualquer dentro dele. O limite é sobre
+          a maior diagonal da malha, não sobre \(m\) e \(n\) separadamente: é o
+          que garante que a partição toda fica fina.
+        </p>
+      </div>
+    </div>
+    <div class="slide-footer">CV-CH2-1957 · CAPÍTULO 2</div>
+  </section>
+
+  <section>
+    <div class="slide-header">SEÇÃO 05 · DEFINIÇÃO</div>
+    <div class="slide-body">
+      <h3>Os Três Elementos</h3>
+      <div class="triple-panel">
+        <div>
+          <p><strong>Região \(D\)</strong></p>
+          <p>
+            O que se varre. Pode ser retângulo, disco, região entre curvas. Só
+            precisa ser limitada.
+          </p>
+        </div>
+        <div>
+          <p><strong>Função \(f\)</strong></p>
+          <p>
+            A grandeza acumulada em cada ponto: densidade, temperatura, altura.
+          </p>
+        </div>
+        <div>
+          <p><strong>Elemento \(dA\)</strong></p>
+          <p>
+            A área infinitesimal. Em coordenadas cartesianas, \(dx\,dy\).
+          </p>
+        </div>
+      </div>
+      <p class="history-insert">
+        Na definição, quem decide é o maior retângulo da partição, não o menor. Um
+        pedaço grande estraga a conta inteira, por mais finos que sejam todos os
+        outros.
+      </p>
+    </div>
+    <div class="slide-footer">CV-CH2-1957 · CAPÍTULO 2</div>
+  </section>
+
+  <section>
+    <div class="slide-header">SEÇÃO 05 · DEFINIÇÃO</div>
+    <div class="slide-body">
+      <h3>Volume Sob a Superfície</h3>
+      <div class="math-section">
+        <p>
+          Para \(f \ge 0\), a integral é o volume entre a superfície \(z=f(x,y)\)
+          e o plano \(xy\), com base \(D\).
+        </p>
+      </div>
+      <div class="canvas-container">
+        <a href="./canvas/volume.html" target="_blank" class="control-button">
+          Abrir Visualização de Volume
+        </a>
+      </div>
+      <p
+        style="font-size: 0.78em; font-style: italic; text-align: center"
+      >
+        Superfície: \(f(x,y) = x^2/4 + y^2/9\). Arraste para rotacionar.
+      </p>
+    </div>
+    <div class="slide-footer">CV-CH2-1957 · CAPÍTULO 2</div>
+  </section>
+
+  <section>
+    <div class="slide-header">SEÇÃO 05 · DEFINIÇÃO</div>
+    <div class="slide-body">
+      <h3>Exemplo</h3>
+      <div class="problem-section">
+        <p>
+          Seja \(f(x,y) = 3\) em \(D = \{(x,y) : x^2 + y^2 \le 1\}\) e \(f(x,y) =
+          7\) no contorno \(x^2+y^2 = 1\). Esta função é integrável? Se for,
+          quanto vale \(\iint_D f\,dA\)?
+        </p>
+      </div>
+      <div class="compact-solution">
+        <div class="fragment">
+          <p>
+            \(f\) é limitada: \(3 \le f \le 7\) em todo ponto de \(D\).
+          </p>
+        </div>
+        <div class="fragment">
+          <p>
+            As descontinuidades estão todas no contorno, que é uma circunferência
+            de comprimento \(2\pi\), logo um conjunto de conteúdo nulo.
+          </p>
+        </div>
+        <div class="fragment">
+          <p>
+            Pelo critério da seção anterior, \(f\) é integrável. O contorno não
+            contribui com área: o valor é \(3\pi\).
+          </p>
+        </div>
+      </div>
+    </div>
+    <div class="slide-footer">CV-CH2-1957 · CAPÍTULO 2</div>
+  </section>
+</section>

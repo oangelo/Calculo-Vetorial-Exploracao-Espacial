@@ -1,0 +1,175 @@
+<section>
+  <section>
+    <div class="slide-header">SEÇÃO 03 · CONJUNTOS DE MEDIDA NULA</div>
+    <div class="slide-body">
+      <h2>Antes de Integrar: Sobra Espaço?</h2>
+      <p>
+        A definição de integral dupla divide a região em retângulos e soma.
+        Antes disso, uma pergunta mais básica: a região em questão tem área? E
+        se, dentro dela, existir um pedaço que não ocupa área nenhuma?
+      </p>
+      <p>
+        O Sputnik pesava 83,6 quilos. Nas contas de lançamento e de órbita, o
+        revestimento polido, o formato da esfera, os detalhes: tudo isso quase
+        não muda o resultado. O que pesa é a massa e a órbita. O que o engenheiro
+        faz, o tempo inteiro, é decidir o que pesa e o que não pesa.
+      </p>
+    </div>
+    <div class="slide-footer">CV-CH2-1957 · CAPÍTULO 2</div>
+  </section>
+
+  <section>
+    <div class="slide-header">SEÇÃO 03 · CONJUNTOS DE MEDIDA NULA</div>
+    <div class="slide-body">
+      <h3>Definição: Conteúdo Nulo em \(\mathbb{R}^2\)</h3>
+      <div class="math-section">
+        <p>
+          Um conjunto \(S \subset \mathbb{R}^2\) tem <strong>conteúdo nulo</strong>
+          se, para todo \(\varepsilon > 0\), existe uma coleção finita de
+          retângulos que cobre \(S\) e cuja soma das áreas é menor que
+          \(\varepsilon\).
+        </p>
+      </div>
+      <div class="formula-spotlight">
+        <p>
+          \[ S \text{ tem conteúdo nulo} \iff \forall \varepsilon >
+          0,\ \exists\, R_1,\dots,R_N :\ S \subset \bigcup_{k=1}^{N} R_k
+          \ \text{ e } \ \sum_{k=1}^{N} A(R_k) < \varepsilon \]
+        </p>
+      </div>
+      <div class="math-section">
+        <p>
+          <strong>Lendo a definição.</strong> \(\varepsilon\) é a área que o
+          adversário permite gastar, e ele escolhe a menor que quiser. \(N\) é
+          finito e depende de \(\varepsilon\). \(A(R_k)\) é a área do retângulo
+          \(k\). O conjunto tem conteúdo nulo quando, para qualquer orçamento de
+          área, existe uma cobertura que cabe nele.
+        </p>
+      </div>
+    </div>
+    <div class="slide-footer">CV-CH2-1957 · CAPÍTULO 2</div>
+  </section>
+
+  <section>
+    <div class="slide-header">SEÇÃO 03 · CONJUNTOS DE MEDIDA NULA</div>
+    <div class="slide-body">
+      <h3>O Exemplo de Controle</h3>
+      <div class="dual-panel">
+        <div class="problem-section">
+          <p>
+            Seja \(L\) o segmento que liga \((0,0)\) a \((1,0)\). Mostre que
+            \(L\) tem conteúdo nulo, cobrindo-o com um retângulo só.
+          </p>
+          <p>
+            Sugestão: a espessura do retângulo é o que você controla. A largura
+            é obrigada pelo segmento.
+          </p>
+        </div>
+        <div class="v-bar"></div>
+        <div class="math-section">
+          <p>
+            <strong>Por que este exemplo primeiro.</strong> Ele mostra onde mora
+            a liberdade da definição: não na largura, que é fixa, mas na
+            espessura, que pode ser tão pequena quanto se queira. Todo conteúdo
+            nulo em \(\mathbb{R}^2\) se prova assim, encolhendo espessura.
+          </p>
+        </div>
+      </div>
+    </div>
+    <div class="slide-footer">CV-CH2-1957 · CAPÍTULO 2</div>
+  </section>
+
+  <section>
+    <div class="slide-header">SEÇÃO 03 · CONJUNTOS DE MEDIDA NULA</div>
+    <div class="slide-body">
+      <h3>Gráfico de Função Contínua</h3>
+      <div class="math-section">
+        <p>
+          Seja \(f:[a,b] \to \mathbb{R}\) contínua e \(G = \{(x, f(x)) : x \in
+          [a,b]\}\) o seu gráfico. Então \(G\) tem conteúdo nulo.
+        </p>
+        <p>
+          <strong>Ideia da prova.</strong> \(f\) é uniformemente contínua no
+          intervalo fechado: dado \(\delta > 0\), existe \(\eta > 0\) tal que
+          \(|x - x'| < \eta\) implica \(|f(x) - f(x')| < \delta\). Divida
+          \([a,b]\) em \(N\) partes iguais, de largura \(\Delta x < \eta\). Em
+          cada pedaço, o gráfico cabe num retângulo de largura \(\Delta x\) e
+          altura \(2\delta\). A soma das áreas é \(2\delta(b-a)\), e \(\delta\)
+          é livre.
+        </p>
+      </div>
+      <p class="history-insert">
+        Uma antena fina cruzando o domínio não tira nem acrescenta grama nenhuma
+        ao total: ela não tem área.
+      </p>
+    </div>
+    <div class="slide-footer">CV-CH2-1957 · CAPÍTULO 2</div>
+  </section>
+
+  <section>
+    <div class="slide-header">SEÇÃO 03 · CONJUNTOS DE MEDIDA NULA</div>
+    <div class="slide-body">
+      <h3>Quais Conjuntos Têm Conteúdo Nulo</h3>
+      <div class="triple-panel">
+        <div>
+          <p><strong>Ponto e conjunto finito</strong></p>
+          <p>
+            Um ponto é um retângulo de área zero. União finita continua com soma
+            de áreas zero.
+          </p>
+        </div>
+        <div>
+          <p><strong>Curva retificável</strong></p>
+          <p>
+            Se o comprimento é finito \(L\), uma faixa de espessura \(h\) em
+            volta da curva tem área no máximo \(2Lh\). Faça \(h\) tender a zero.
+          </p>
+        </div>
+        <div>
+          <p><strong>União enumerável</strong></p>
+          <p>
+            Se cada \(S_n\) tem conteúdo nulo, \(\bigcup_n S_n\) também tem. O
+            orçamento de área se reparte na soma \(\varepsilon/2^n\).
+          </p>
+        </div>
+      </div>
+      <div class="math-section">
+        <p>
+          <strong>Uma pergunta natural.</strong> Se "enumerável" já resolve o
+          caso da união, por que a definição de conteúdo nulo pede cobertura
+          finita? Porque conteúdo nulo é mais exigente que medida nula: quer a
+          área arbitrariamente pequena cobrindo com <em>finitos</em> retângulos.
+          Em \(\mathbb{R}^2\), todo conjunto enumerável tem conteúdo nulo, e a
+          união enumerável deles também tem. Medida nula troca "finita" por
+          "enumerável" justamente para se comportar bem na passagem ao limite,
+          e é ela que entra no critério de integrabilidade, na seção seguinte.
+        </p>
+      </div>
+    </div>
+    <div class="slide-footer">CV-CH2-1957 · CAPÍTULO 2</div>
+  </section>
+
+  <section>
+    <div class="slide-header">SEÇÃO 03 · CONJUNTOS DE MEDIDA NULA</div>
+    <div class="slide-body">
+      <h3>Exemplos</h3>
+      <div class="problem-section">
+        <p>
+          \(f(x,y) = 4 - x^2 - y^2\) sobre o disco \(D = \{(x,y) : x^2 + y^2 \le
+          4\}\). Calcule \(\iint_D f\,dA\).
+        </p>
+        <p>
+          \(\iint_D (x^2 + y^2)\,dA\) sobre o quadrado \([0,1] \times [0,1]\), e
+          os dois pontos onde \(f\) é descontínua: qual é o efeito deles no
+          valor?
+        </p>
+        <p>
+          Encontre o centroide de \(D = \{(x,y) : 0 \le y \le 1-x^2,\ -1 \le x
+          \le 1\}\) usando \(\bar{x} = \frac{1}{A}\iint_D x\,dA\). O contorno de
+          \(D\) é uma curva: ele altera a área?
+        </p>
+      </div>
+    </div>
+    <div class="slide-footer">CV-CH2-1957 · CAPÍTULO 2</div>
+  </section>
+</section>

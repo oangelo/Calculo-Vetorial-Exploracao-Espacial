@@ -1,0 +1,149 @@
+<section>
+  <section>
+    <div class="slide-header">SEÇÃO 06 · INTEGRABILIDADE</div>
+    <div class="slide-body">
+      <h2>Quando a Integral Existe</h2>
+      <p>
+        Nem toda função tem soma de Riemann convergente. Uma função pode explodir
+        perto de um ponto, ou oscilar tanto que a soma nunca estabiliza. O
+        critério abaixo diz quando a integral dupla existe, sem exigir que a
+        função seja contínua.
+      </p>
+      <p class="history-insert">
+        Em 1957 a computação de órbitas ainda era feita por pessoas com lápis,
+        régua e tabela. Exigir continuidade em todo ponto teria eliminado metade
+        dos modelos reais da fila de trabalho.
+      </p>
+    </div>
+    <div class="slide-footer">CV-CH2-1957 · CAPÍTULO 2</div>
+  </section>
+
+  <section>
+    <div class="slide-header">SEÇÃO 06 · INTEGRABILIDADE</div>
+    <div class="slide-body">
+      <h3>Três Exigências, Nenhuma é Continuidade</h3>
+      <div class="triple-panel">
+        <div>
+          <p><strong>1. Função limitada</strong></p>
+          <p>
+            Existem \(m\) e \(M\) com \(m \le f(x,y) \le M\) em todo \(D\). A
+            função não pode explodir.
+          </p>
+        </div>
+        <div>
+          <p><strong>2. Descontinuidades raras</strong></p>
+          <p>
+            O conjunto \(D_f\) dos pontos onde \(f\) falha tem conteúdo nulo. Não
+            ocupa área.
+          </p>
+        </div>
+        <div>
+          <p><strong>3. Domínio finito</strong></p>
+          <p>
+            \(D\) está dentro de um retângulo. Somar sobre o infinito não é
+            somar.
+          </p>
+        </div>
+      </div>
+      <div class="math-section">
+        <p>
+          <strong>A ideia antes da fórmula.</strong> Para somar, a função precisa
+          falhar em poucos lugares, e nenhum desses lugares pode preencher área.
+          Continuidade em todo ponto seria luxo: as três condições bastam.
+        </p>
+      </div>
+    </div>
+    <div class="slide-footer">CV-CH2-1957 · CAPÍTULO 2</div>
+  </section>
+
+  <section>
+    <div class="slide-header">SEÇÃO 06 · INTEGRABILIDADE</div>
+    <div class="slide-body">
+      <h3>Teorema de Integrabilidade</h3>
+      <div class="math-section">
+        <p>
+          <strong>Medida nula:</strong> \(S \subset \mathbb{R}^2\) tem medida
+          nula se, para todo \(\varepsilon > 0\), existe uma coleção
+          <em>enumerável</em> de retângulos que cobre \(S\) e cuja soma das áreas
+          é menor que \(\varepsilon\). A diferença para conteúdo nulo é só uma
+          palavra: enumerável no lugar de finita.
+        </p>
+      </div>
+      <div class="formula-spotlight">
+        <p>
+          \(f\) limitada em \(D\) limitado, com \(D_f\) de medida nula
+          \(\Longrightarrow\) \(\iint_D f\,dA\) existe.
+        </p>
+      </div>
+      <div class="math-section">
+        <p>
+          <strong>Os símbolos.</strong> \(D_f\) é o conjunto dos pontos de \(D\)
+          onde \(f\) é descontínua. \(D\) limitado significa contido em algum
+          retângulo. As três condições, juntas, garantem que o limite das somas
+          de Riemann existe e não depende das escolhas.
+        </p>
+        <p>
+          <strong>Por que medida e não conteúdo.</strong> O critério precisa
+          resistir a uma função descontínua numa infinidade enumerável de curvas.
+          Medida nula é estável por união enumerável; conteúdo nulo não é. Na
+          prática, para as funções deste curso, os dois dão a mesma resposta.
+        </p>
+      </div>
+    </div>
+    <div class="slide-footer">CV-CH2-1957 · CAPÍTULO 2</div>
+  </section>
+
+  <section>
+    <div class="slide-header">SEÇÃO 06 · INTEGRABILIDADE</div>
+    <div class="slide-body">
+      <h3>A Dimensão Muda o Jogo</h3>
+      <div class="dual-panel">
+        <div class="math-section">
+          <p><strong>Em \(\mathbb{R}^2\)</strong></p>
+          <p>
+            Pontos e curvas têm área zero. Uma função descontínua ao longo de uma
+            curva ainda é integrável no plano.
+          </p>
+        </div>
+        <div class="v-bar"></div>
+        <div class="math-section">
+          <p><strong>Em \(\mathbb{R}^3\)</strong></p>
+          <p>
+            Pontos, curvas e superfícies têm volume zero. Um plano inteiro de
+            descontinuidade não impede a integral tripla.
+          </p>
+        </div>
+      </div>
+      <p>
+        Quanto maior a dimensão, mais perdoável é a falha: em três dimensões,
+        todos os conjuntos que não ocupam volume são ignoráveis.
+      </p>
+    </div>
+    <div class="slide-footer">CV-CH2-1957 · CAPÍTULO 2</div>
+  </section>
+
+  <section>
+    <div class="slide-header">SEÇÃO 06 · INTEGRABILIDADE</div>
+    <div class="slide-body">
+      <h3>Exemplos</h3>
+      <div class="problem-section">
+        <p>
+          \(f(x,y) = 2x + y\) sobre o retângulo \(D =
+          [0,1]\times[0,2]\). Verifique, uma a uma, as três condições e conclua
+          que \(\iint_D f\,dA\) existe.
+        </p>
+        <p>
+          \(f(x,y) = 1\) se \(y \ge 0\) e \(f(x,y) = 0\) se \(y < 0\), sobre \(D
+          = [-1,1]\times[-1,1]\). Onde está a descontinuidade? Ela ocupa área?
+          Calcule o valor da integral.
+        </p>
+        <p>
+          \(f(x,y) = 1/(x^2+y^2)\) sobre o disco \(x^2+y^2 \le 1\), com
+          \(f(0,0)=0\). Qual das três condições falha, e o que isso significa
+          para \(\iint_D f\,dA\)?
+        </p>
+      </div>
+    </div>
+    <div class="slide-footer">CV-CH2-1957 · CAPÍTULO 2</div>
+  </section>
+</section>
