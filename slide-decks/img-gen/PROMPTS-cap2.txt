@@ -1,0 +1,139 @@
+PROMPTS — CAPÍTULO 2 (Integrais Duplas, Era Sputnik)
+Cenas estilizadas. Regime "vulneráveis": adaptar a estética, sem satirizar, sem deformar.
+Gerado/testado no Qwen-Image (sd-cli, Oráculo). Os prompts abaixo são autossuficientes —
+funcionam em qualquer gerador que aceite prompt longo em inglês.
+
+═══════════════════════════════════════════════════════════════════════
+1. KATHERINE JOHNSON NO LANGLEY, 1962  (a que ainda não ficou boa)
+═══════════════════════════════════════════════════════════════════════
+
+PROMPT:
+
+Screenprint poster, three flat inks only — black, cream and dull ochre — applied as
+solid shapes with hard edges; every form is a silhouette or a flat plane, no interior
+shading, no gradients; a visible halftone dot screen in the mid tones; paper grain;
+heavy black contour line around every form.
+
+Subject: Katherine Johnson, the NASA mathematician, in 1962. A Black woman in her
+forties, short tightly curled hair, thin wire-rimmed glasses, a pearl necklace, a crisp
+white short-sleeved dress with a collar. She sits on the RIGHT side of the frame in
+three-quarter profile, turned toward the LEFT, leaning forward over a desk, holding a
+pencil upright in her right hand, writing on a printed table of rows and columns of
+numbers that fills the lower centre of the picture. Her left forearm, wearing a
+wristwatch and a ring, rests on that sheet in the foreground.
+
+LEFT side of the frame, on the desk: a large grey mechanical full-keyboard calculating
+machine with rows of round keys; behind and above it, a transparent glass globe held in
+metal meridian rings on a dark pedestal; along the left edge, a tall dark binder
+standing upright, a small holder of stacked white index cards, two round metal tins.
+
+Background: two windows with horizontal venetian blinds, one at the top left and one at
+the top right; dark office cabinets and trays stacked with paper behind her; the back of
+her chair in deep shadow at the lower right. Light from the front left.
+
+Landscape 5:4 composition, wide shot, exactly this arrangement of objects. A dignified
+documentary portrait: nothing exaggerated, nothing deformed, no caricature. No lettering
+anywhere; the numbers on the sheet are abstract marks, not readable digits.
+
+NEGATIVE PROMPT (se o gerador aceitar):
+
+photograph, photographic grain, continuous tone, soft shading, smooth gradients,
+airbrush, 3d render, depth of field, bokeh, realistic skin, glossy, caricature, deformed
+face, distorted anatomy, extra fingers, melted hands, text, letters, digits, watermark,
+signature, logo
+
+PARÂMETROS: 1024x800 ou 1280x1024 (5:4 paisagem) · 28-30 passos · CFG 4-5 (SDXL: 5-7)
+
+═══════════════════════════════════════════════════════════════════════
+2. PLACA "COLORED / WAITING ROOM"  (ficou boa — referência de estilo)
+═══════════════════════════════════════════════════════════════════════
+
+PROMPT:
+
+Ink line drawing on off-white paper, screenprint poster: heavy black brush contours,
+flat spot colours only, ben-day dot texture, coarse paper grain, slight colour
+misregistration, hard flat shadows, no photographic light.
+
+Subject: a Jim Crow-era sign hanging from the corner of a tiled building, seen from
+below against a pale sky; a horizontal rectangular panel with a thin dark frame; across
+its top reads COLORED in thick black capitals; below it a black horizontal bar ending on
+the left in a clean triangular arrow head, and inside the bar the words WAITING ROOM in
+white capitals; two small clamps bolt the panel to a rusted bar above it; a brick cornice
+and one thin wire cross the lower part of the frame.
+
+The lettering must be exact and legible: COLORED and WAITING ROOM, nothing else written
+anywhere. No people, no faces.
+
+NEGATIVE PROMPT:
+
+photograph, realistic, 3d render, depth of field, bokeh, soft gradient, airbrush, extra
+words, misspelled letters, gibberish, caricature, deformed shapes, people, hands
+
+PARÂMETROS: quadrado · 832x832 ou 1024x1024
+
+═══════════════════════════════════════════════════════════════════════
+3. CORREDOR COM DOIS BANHEIROS  (ficou boa)
+═══════════════════════════════════════════════════════════════════════
+
+PROMPT:
+
+Ink line drawing on off-white paper, screenprint poster: heavy black brush contours,
+flat spot colours only, ben-day dot texture, coarse paper grain, slight colour
+misregistration, hard flat shadows, no photographic light.
+
+Subject: an interior corridor of a 1950s American office building, seen straight on: a
+bare tiled wall with exactly two adjacent doors of the same size, nothing between them;
+each door has a small rectangular enamel plate screwed at eye height, the left plate
+reads WHITE and the right plate reads COLORED, the two words in heavy black capitals;
+tiled dado, terrazzo floor, a plain wall clock above the doors; no sink, no mirror, no
+furniture. Empty, quiet, institutional.
+
+Only two words written in the whole image, spelled exactly WHITE and COLORED, nothing
+else. No people, no hands, no faces.
+
+NEGATIVE PROMPT:
+
+photograph, realistic, 3d render, depth of field, bokeh, soft gradient, airbrush, sink,
+mirror, furniture, third door, extra words, misspelled letters, people, caricature,
+deformed shapes, melted letters
+
+PARÂMETROS: quadrado · 832x832 ou 1024x1024
+
+═══════════════════════════════════════════════════════════════════════
+REGRAS QUE CUSTARAM GERAÇÃO PARA DESCOBRIR — valem em qualquer gerador
+═══════════════════════════════════════════════════════════════════════
+
+1. A cláusula de estilo vem PRIMEIRO. No fim do prompt ela é decoração e o modelo
+   devolve fotografia com filtro.
+
+2. Não use imagem de referência (img2img / IP-Adapter) esperando desenho. Referência
+   ancora o realismo: o modelo entende "edite esta foto" e repinta. Se for usar
+   referência, peça explicitamente "keep the exact composition, change only the
+   rendering" e espere um resultado mais próximo de duotone do que de nanquim.
+
+3. Nomeie a pessoa. "Uma matemática negra de quarenta anos" faz o modelo inventar
+   outra cena; "Katherine Johnson, the NASA mathematician, 1962" segura fisionomia e
+   enquadramento.
+
+4. Ancore a composição pelo lado do quadro: "she sits on the RIGHT, turned LEFT; the
+   calculator and the globe are on the LEFT". Modelo não obedece a "fundo com armários";
+   obedece a "armários atrás dela, à direita".
+
+5. Palavras que puxam para foto: portrait, documentary, photograph, "press photo",
+   realistic, cinematic. Se o resultado vier fotográfico, remova todas e acrescente
+   "posterized to three tones, risograph print, flat ink".
+
+6. Palavras que puxam para o grotesco (e não devem entrar neste regime): caricature,
+   exaggerated anatomy, grotesque, deformed. Vão sempre no negativo.
+
+7. Texto dentro da imagem só quando o texto É o sujeito (a placa). Aí a grafia entra no
+   prompt, e se confere letra por letra na imagem final.
+
+8. Mão segurando objeto é o ponto mais frágil de qualquer gerador. Duas saídas: pedir
+   "hands simplified to flat shapes", ou compor o enquadramento para a mão ficar pequena.
+
+9. Meios-tons/retícula: se sair grosseira demais e comer o rosto, peça "fine halftone".
+   Se sair fotográfica, peça "coarse halftone, visible dots".
+
+10. O modelo destilado (turbo, 8 passos) colapsa cena complexa com pessoa para foto.
+    Modelo base com 28-30 passos segura o estilo.
