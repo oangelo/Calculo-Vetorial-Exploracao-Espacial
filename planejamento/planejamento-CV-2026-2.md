@@ -11,12 +11,12 @@
 
 ## Resumo
 
-| Item                              | Quantidade | Carga      |
-| --------------------------------- | ---------- | ---------- |
-| Aulas de conteúdo                 | 23         | 57h30      |
-| Avaliações (uma por capítulo)     | 10         | —          |
-| **Total de aulas na grade**       | **33**     | —          |
-| Prova Final (PF)                  | 1          | fora da grade de aulas |
+| Item                          | Quantidade | Carga                  |
+| ----------------------------- | ---------- | ---------------------- |
+| Aulas de conteúdo             | 23         | 57h30                  |
+| Avaliações (uma por capítulo) | 10         | —                      |
+| **Total de aulas na grade**   | **33**     | —                      |
+| Prova Final (PF)              | 1          | fora da grade de aulas |
 
 **Regra da grade:** o **último dia de cada capítulo é a avaliação daquele capítulo**. Não há dia de revisão nem reserva — a grade não tem folga (ver [Notas de planejamento](#notas-de-planejamento)).
 
@@ -43,73 +43,73 @@
 
 ## Cronograma de Aulas
 
-| #   | Data            | Cap  | Aula       | Conteúdo                                                                                           |
-| --- | --------------- | ---- | ---------- | -------------------------------------------------------------------------------------------------- |
-| 1   | Qua 18/nov      | 0    | 1/3        | Revisão — GA, Cônicas, Derivada, Integral                                                          |
-| 2   | Seg 23/nov      | 0    | 2/3        | Revisão — GA, Cônicas, Derivada, Integral                                                          |
-| 3   | Qua 25/nov      | 0    | 3/3        | Revisão — GA, Cônicas, Derivada, Integral                                                          |
-| 4   | **Seg 30/nov**  | 0    | avaliação  | 📝 **Avaliação — Cap 0** · [especificação](https://oangelo.github.io/Calculo-Vetorial-Exploracao-Espacial/especificacoes/capitulo-0-revisao/especificacao.html) |
-| 5   | Qua 02/dez      | 1    | 1/2        | Funções de Várias Variáveis Reais a Valores Vetoriais                                              |
-| 6   | Seg 07/dez      | 1    | 2/2        | Funções de Várias Variáveis Reais a Valores Vetoriais                                              |
-| 7   | **Qua 09/dez**  | 1    | avaliação  | 📝 **Avaliação — Cap 1** · [especificação](https://oangelo.github.io/Calculo-Vetorial-Exploracao-Espacial/especificacoes/capitulo-1-funcoes-vetoriais/especificacao.html) |
-| 8   | Seg 14/dez      | 2    | 1/2        | Integrais Duplas                                                                                   |
-| 9   | Qua 16/dez      | 2    | 2/2        | Integrais Duplas                                                                                   |
-| 10  | **Seg 21/dez**  | 2    | avaliação  | 📝 **Avaliação — Cap 2** (última aula antes do recesso)                                             |
-| 11  | Qua 20/jan      | 3    | 1/2        | Mudança de Variáveis na Integral Dupla                                                             |
-| 12  | Seg 25/jan      | 3    | 2/2        | Mudança de Variáveis na Integral Dupla                                                             |
-| 13  | **Qua 27/jan**  | 3    | avaliação  | 📝 **Avaliação — Cap 3**                                                                            |
-| 14  | Seg 01/fev      | 4    | 1/2        | Integrais Triplas — Coordenadas e Aplicações                                                       |
-| 15  | Qua 03/fev      | 4    | 2/2        | Integrais Triplas — Coordenadas e Aplicações                                                       |
-| 16  | **Seg 15/fev**  | 4    | avaliação  | 📝 **Avaliação — Cap 4** (primeira aula após o Carnaval)                                            |
-| 17  | Qua 17/fev      | 5    | 1/2        | Integrais de Linha                                                                                 |
-| 18  | Seg 22/fev      | 5    | 2/2        | Integrais de Linha                                                                                 |
-| 19  | **Qua 24/fev**  | 5    | avaliação  | 📝 **Avaliação — Cap 5**                                                                            |
-| 20  | Seg 01/mar      | 6    | 1/2        | Campos Conservativos                                                                               |
-| 21  | Qua 03/mar      | 6    | 2/2        | Campos Conservativos                                                                               |
-| 22  | **Seg 08/mar**  | 6    | avaliação  | 📝 **Avaliação — Cap 6**                                                                            |
-| 23  | Qua 10/mar      | 7    | 1/2        | Teorema de Green                                                                                   |
-| 24  | Seg 15/mar      | 7    | 2/2        | Teorema de Green                                                                                   |
-| 25  | **Qua 17/mar**  | 7    | avaliação  | 📝 **Avaliação — Cap 7**                                                                            |
-| 26  | Seg 22/mar      | 8    | 1/2        | Área e Integral de Superfície                                                                      |
-| 27  | Qua 24/mar      | 8    | 2/2        | Área e Integral de Superfície                                                                      |
-| 28  | **Seg 29/mar**  | 8    | avaliação  | 📝 **Avaliação — Cap 8**                                                                            |
-| 29  | Qua 31/mar      | 9+10 | 1/4        | Teorema da Divergência e Teorema de Stokes no Espaço                                               |
-| 30  | Seg 05/abr      | 9+10 | 2/4        | Teorema da Divergência e Teorema de Stokes no Espaço                                               |
-| 31  | Qua 07/abr      | 9+10 | 3/4        | Teorema da Divergência e Teorema de Stokes no Espaço                                               |
-| 32  | Seg 12/abr      | 9+10 | 4/4        | Teorema da Divergência e Teorema de Stokes no Espaço                                               |
-| 33  | **Qua 14/abr**  | 9+10 | avaliação  | 📝 **Avaliação — Cap 9+10** (última aula do período)                                                |
+| #   | Data           | Cap  | Aula      | Conteúdo                                                                                                                                                                                                |
+| --- | -------------- | ---- | --------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 1   | Qua 18/nov     | 0    | 1/3       | Revisão — GA, Cônicas, Derivada, Integral                                                                                                                                                               |
+| 2   | Seg 23/nov     | 0    | 2/3       | Revisão — GA, Cônicas, Derivada, Integral                                                                                                                                                               |
+| 3   | Qua 25/nov     | 0    | 3/3       | Revisão — GA, Cônicas, Derivada, Integral                                                                                                                                                               |
+| 4   | **Seg 30/nov** | 0    | avaliação | 📝 **Avaliação — Cap 0** · [especificação](https://oangelo.github.io/Calculo-Vetorial-Exploracao-Espacial/especificacoes/capitulo-0-revisao/especificacao.html)                                         |
+| 5   | Qua 02/dez     | 1    | 1/2       | Funções de Várias Variáveis Reais a Valores Vetoriais                                                                                                                                                   |
+| 6   | Seg 07/dez     | 1    | 2/2       | Funções de Várias Variáveis Reais a Valores Vetoriais                                                                                                                                                   |
+| 7   | **Qua 09/dez** | 1    | avaliação | 📝 **Avaliação — Cap 1** · [especificação](https://oangelo.github.io/Calculo-Vetorial-Exploracao-Espacial/especificacoes/capitulo-1-funcoes-vetoriais/especificacao.html)                               |
+| 8   | Seg 14/dez     | 2    | 1/2       | Integrais Duplas                                                                                                                                                                                        |
+| 9   | Qua 16/dez     | 2    | 2/2       | Integrais Duplas                                                                                                                                                                                        |
+| 10  | **Seg 21/dez** | 2    | avaliação | 📝 **Avaliação — Cap 2** · [especificação](https://oangelo.github.io/Calculo-Vetorial-Exploracao-Espacial/especificacoes/capitulo-2-integrais-duplas/especificacao.html) (última aula antes do recesso) |
+| 11  | Qua 20/jan     | 3    | 1/2       | Mudança de Variáveis na Integral Dupla                                                                                                                                                                  |
+| 12  | Seg 25/jan     | 3    | 2/2       | Mudança de Variáveis na Integral Dupla                                                                                                                                                                  |
+| 13  | **Qua 27/jan** | 3    | avaliação | 📝 **Avaliação — Cap 3**                                                                                                                                                                                |
+| 14  | Seg 01/fev     | 4    | 1/2       | Integrais Triplas — Coordenadas e Aplicações                                                                                                                                                            |
+| 15  | Qua 03/fev     | 4    | 2/2       | Integrais Triplas — Coordenadas e Aplicações                                                                                                                                                            |
+| 16  | **Seg 15/fev** | 4    | avaliação | 📝 **Avaliação — Cap 4** (primeira aula após o Carnaval)                                                                                                                                                |
+| 17  | Qua 17/fev     | 5    | 1/2       | Integrais de Linha                                                                                                                                                                                      |
+| 18  | Seg 22/fev     | 5    | 2/2       | Integrais de Linha                                                                                                                                                                                      |
+| 19  | **Qua 24/fev** | 5    | avaliação | 📝 **Avaliação — Cap 5**                                                                                                                                                                                |
+| 20  | Seg 01/mar     | 6    | 1/2       | Campos Conservativos                                                                                                                                                                                    |
+| 21  | Qua 03/mar     | 6    | 2/2       | Campos Conservativos                                                                                                                                                                                    |
+| 22  | **Seg 08/mar** | 6    | avaliação | 📝 **Avaliação — Cap 6**                                                                                                                                                                                |
+| 23  | Qua 10/mar     | 7    | 1/2       | Teorema de Green                                                                                                                                                                                        |
+| 24  | Seg 15/mar     | 7    | 2/2       | Teorema de Green                                                                                                                                                                                        |
+| 25  | **Qua 17/mar** | 7    | avaliação | 📝 **Avaliação — Cap 7**                                                                                                                                                                                |
+| 26  | Seg 22/mar     | 8    | 1/2       | Área e Integral de Superfície                                                                                                                                                                           |
+| 27  | Qua 24/mar     | 8    | 2/2       | Área e Integral de Superfície                                                                                                                                                                           |
+| 28  | **Seg 29/mar** | 8    | avaliação | 📝 **Avaliação — Cap 8**                                                                                                                                                                                |
+| 29  | Qua 31/mar     | 9+10 | 1/4       | Teorema da Divergência e Teorema de Stokes no Espaço                                                                                                                                                    |
+| 30  | Seg 05/abr     | 9+10 | 2/4       | Teorema da Divergência e Teorema de Stokes no Espaço                                                                                                                                                    |
+| 31  | Qua 07/abr     | 9+10 | 3/4       | Teorema da Divergência e Teorema de Stokes no Espaço                                                                                                                                                    |
+| 32  | Seg 12/abr     | 9+10 | 4/4       | Teorema da Divergência e Teorema de Stokes no Espaço                                                                                                                                                    |
+| 33  | **Qua 14/abr** | 9+10 | avaliação | 📝 **Avaliação — Cap 9+10** (última aula do período)                                                                                                                                                    |
 
 ---
 
 ## Avaliações
 
-| Avaliação              | Data   | Conteúdo                        |
-| ---------------------- | ------ | ------------------------------- |
-| Avaliação 1            | 30/nov | Cap 0                           |
-| Avaliação 2            | 09/dez | Cap 1 · [especificação](https://oangelo.github.io/Calculo-Vetorial-Exploracao-Espacial/especificacoes/capitulo-1-funcoes-vetoriais/especificacao.html) |
-| Avaliação 3            | 21/dez | Cap 2                           |
-| Avaliação 4            | 27/jan | Cap 3                           |
-| Avaliação 5            | 15/fev | Cap 4                           |
-| Avaliação 6            | 24/fev | Cap 5                           |
-| Avaliação 7            | 08/mar | Cap 6                           |
-| Avaliação 8            | 17/mar | Cap 7                           |
-| Avaliação 9            | 29/mar | Cap 8                           |
-| Avaliação 10           | 14/abr | Caps 9 e 10                     |
-| 🎓 **Prova Final (PF)** | 19/abr | Conteúdo integral da disciplina |
+| Avaliação               | Data   | Conteúdo                                                                                                                                               |
+| ----------------------- | ------ | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Avaliação 1             | 30/nov | Cap 0                                                                                                                                                  |
+| Avaliação 2             | 09/dez | Cap 1 · [especificação](https://oangelo.github.io/Calculo-Vetorial-Exploracao-Espacial/especificacoes/capitulo-1-funcoes-vetoriais/especificacao.html) |
+| Avaliação 3             | 21/dez | Cap 2 · [especificação](https://oangelo.github.io/Calculo-Vetorial-Exploracao-Espacial/especificacoes/capitulo-2-integrais-duplas/especificacao.html)  |
+| Avaliação 4             | 27/jan | Cap 3                                                                                                                                                  |
+| Avaliação 5             | 15/fev | Cap 4                                                                                                                                                  |
+| Avaliação 6             | 24/fev | Cap 5                                                                                                                                                  |
+| Avaliação 7             | 08/mar | Cap 6                                                                                                                                                  |
+| Avaliação 8             | 17/mar | Cap 7                                                                                                                                                  |
+| Avaliação 9             | 29/mar | Cap 8                                                                                                                                                  |
+| Avaliação 10            | 14/abr | Caps 9 e 10                                                                                                                                            |
+| 🎓 **Prova Final (PF)** | 19/abr | Conteúdo integral da disciplina                                                                                                                        |
 
 ---
 
 ## Calendário Acadêmico 2026/2
 
-| Marco                                  | Datas                     |
-| -------------------------------------- | ------------------------- |
-| Início das aulas                       | 18/nov/2026               |
-| Recesso natalino                       | 23/dez/2026 a 03/jan/2027 |
-| Férias docentes                        | 04 a 18/jan/2027          |
-| Recesso de Carnaval                    | 05 a 10/fev/2027          |
-| Término das aulas                      | 17/abr/2027               |
-| Exames finais                          | 19 a 24/abr/2027          |
-| **PF de Cálculo Vetorial (T.01)**      | 19/abr/2027, 13:20–16:00  |
+| Marco                             | Datas                     |
+| --------------------------------- | ------------------------- |
+| Início das aulas                  | 18/nov/2026               |
+| Recesso natalino                  | 23/dez/2026 a 03/jan/2027 |
+| Férias docentes                   | 04 a 18/jan/2027          |
+| Recesso de Carnaval               | 05 a 10/fev/2027          |
+| Término das aulas                 | 17/abr/2027               |
+| Exames finais                     | 19 a 24/abr/2027          |
+| **PF de Cálculo Vetorial (T.01)** | 19/abr/2027, 13:20–16:00  |
 
 **Datas de aula suspensas** (segundas e quartas dentro dos recessos):
 
